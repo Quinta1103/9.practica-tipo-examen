@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Formulario de información</h1>
+    <form action="formulario.php" method="post">
+        <fieldset>
+            <p>
+                <label for="nomb">Nombre y Apellidos</label>
+                <input maxlength="50" type="text" name="nomb" id="nomb">
+            </p>
+            <p>
+                <label for="cont">Contraseña</label>
+                <input maxlength="8" type="text" name="cont" id="cont">
+            </p>
+            <p>
+                <label for="usu">Usuario</label>
+                <input type="text" name="usu" id="usu" value="anónimo" disabled>
+            </p>
+            <p>
+                <label for="niv">Nivel</label>
+            </p>
+            <p>
+            <label for="prof">Profesional</label>
+            <input type="radio" name="prof" id="prof">
+            </p>
+            <p>
+            <label for="avan">Avanzado</label>
+            <input type="radio" name="avan" id="avan" checked>
+            </p>
+            <p>
+            <label for="prin">Principiante</label>
+            <input type="radio" name="prin" id="prin">
+            </p>
+        </fieldset>
+        <p>
+            <label for="nac">Nacionalidad</label>
+            <select name="nac" id="nac">
+                <option value="españa">España</option>
+                <option value="inglaterra">Inglaterra</option>
+                <option value="francia">Francia</option>
+            </select>
+        </p>
+        <p>
+            <label for="desc">Descripción</label>
+            <textarea name="desc" id="desc"></textarea>
+        </p>
+        <p>
+            <input checked type="checkbox" name="dese" id="dese">
+            <label for="dese">Deseo recibir información sobre novedades y ofertas</label>
+        </p>
+        <p>
+            <input type="checkbox" name="decl" id="decl">
+            <label for="decl">Declaro haber leído y aceptar las condiciones generales del programa y la normativa sobre protección de datos</label>
+        </p>
+        <p>
+            <label for="arch">Adjuntar foto:</label>
+            <input type="file" name="arch" id="arch">
+        </p>
+        <p>
+            <input type="submit" value="Enviar">
+            <input type="reset" value="Borrar datos">
+        </p>
+    </form>
+</body>
+</html>
